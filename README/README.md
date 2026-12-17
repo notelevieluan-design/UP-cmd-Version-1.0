@@ -211,3 +211,6 @@ title %titulo%
 
 goto prompt
 ```
+## Thanks for reading!
+
+Thank you for reading and testing the program! I plan to update it using your ideas for commands and the feedback you’ve provided!
